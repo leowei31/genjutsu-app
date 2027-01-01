@@ -48,9 +48,8 @@ If you try it, [tell us how it went](https://github.com/leowei31/genjutsu-app/is
 ## Install on a Mac
 
 1. Open the `.dmg` file and drag genjutsu into Applications.
-2. Open genjutsu. macOS says that it cannot check the app, because it is not signed by Apple.
-3. Open System Settings > Privacy & Security, scroll down, and click **Open Anyway** next to genjutsu.
-4. Allow the camera and the microphone when asked. If the app stops, open it again after that.
+2. Open genjutsu. macOS says that it was downloaded from the internet, so click **Open**.
+3. Allow the camera and the microphone when asked. If the app stops, open it again after that.
 
 ## Install on Windows
 
