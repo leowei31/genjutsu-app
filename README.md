@@ -43,7 +43,7 @@ Macs need macOS 14.5 or newer.
 Apple menu > About This Mac shows your chip and your macOS version.
 
 **Beta** means that the app passes its automatic tests, but nobody has tried it by hand yet.
-If you try it, [tell us how it went](https://github.com/leowei31/genjutsu-app/issues).
+If you can help, follow the [10 minute checklist](BETA.md) and tell us how it went.
 
 ## Install on a Mac
 
